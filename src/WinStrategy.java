@@ -5,8 +5,8 @@ import java.util.Map;
 
 public class WinStrategy {
     private final int size;
-    private final List> rowCounts;
-    private final List> colCounts;
+    private final List<Map<Character, Integer>> rowCounts;
+private final List<Map<Character, Integer>> colCounts;
     private final Map<Character, Integer> leftDiagCount;
     private final Map<Character, Integer> rightDiagCount;
 
